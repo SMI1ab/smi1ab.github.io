@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1500 800" preserveAspectRatio="none" fill="none" stroke="#5686ce" stroke-width="1.1">
+  <defs>
+    <path id="ridge" d="M-120 465C-42 395 22 432 49 352S73 247 148 232 220 166 209 129 183 5 284 4 362 45 463-98"/>
+    <g id="contours" opacity=".20">
+      <use xlink:href="#ridge" transform="translate(-165 -72) scale(.88)"/>
+      <use xlink:href="#ridge" transform="translate(-139 -60) scale(.91)"/>
+      <use xlink:href="#ridge" transform="translate(-116 -51) scale(.94)"/>
+      <use xlink:href="#ridge" transform="translate(-88 -38) scale(.97)" stroke-width="1.65"/>
+      <use xlink:href="#ridge" transform="translate(-65 -24)"/>
+      <use xlink:href="#ridge" transform="translate(-40 -11) scale(1.02)"/>
+      <use xlink:href="#ridge" transform="translate(-19 -4) scale(1.05)"/>
+      <use xlink:href="#ridge" transform="scale(1.08)"/>
+      <use xlink:href="#ridge" transform="translate(25 9) scale(1.11)" stroke-width="1.65"/>
+      <use xlink:href="#ridge" transform="translate(57 21) scale(1.15)"/>
+      <use xlink:href="#ridge" transform="translate(82 37) scale(1.2)"/>
+      <use xlink:href="#ridge" transform="translate(103 62) scale(1.23)"/>
+      <use xlink:href="#ridge" transform="translate(121 91) scale(1.27)"/>
+    </g>
+  </defs>
+  <use xlink:href="#contours" transform="translate(-17 -11)"/>
+  <use xlink:href="#contours" transform="translate(1540 93) scale(-.97 .93) rotate(-23)"/>
+</svg>

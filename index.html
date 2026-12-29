@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>空间多尺度智能 · 西南交通大学 | SMI Lab</title>
+  <meta name="description" content="西南交通大学计算机与人工智能学院空间多尺度智能团队。研究方向包括层次学习、几何表征与三维点云理解。">
+  <meta name="theme-color" content="#060c19">
+  <link rel="icon" href="assets/smi-contour.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="content.js" defer></script>
+  <script src="publications.js" defer></script>
+  <script src="shapes.js" defer></script>
+  <link rel="stylesheet" href="cine.css?v=20">
+  <script src="vendor/cine.js?v=20" defer></script>
+  <script src="app.js?v=20" defer></script>
+</head>
+<body class="cine">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="restart" viewBox="0 0 24 24"><path d="M4 10a8.2 8.2 0 1 1 .8 6M4 4v6h6"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3.2" d="M8 6v12m8-12v12"/></symbol>
+    <symbol id="resume" viewBox="0 0 24 24"><path d="M7 5v14l12-7Z" fill="currentColor"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="M16 16l5 5"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19 M12 2.5c5.3 4.6 5.3 14.4 0 19-5.3-4.6-5.3-14.4 0-19Z"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M2 6.5h20M2 12h20M2 17.5h20"/></symbol>
+  </svg>
+  <a href="#main" class="skip" data-i="skip">跳转到正文</a>
+  <header>
+    <div class="wrap bar">
+      <a href="#home" class="brand" aria-label="SMI Lab">
+        <img width="44" height="38" src="assets/smi-contour.svg" alt="">
+        <span>SMI <b>Lab</b></span>
+      </a>
+      <nav id="navigation" data-label="nav">
+        <a href="#home" data-i="home" aria-current="location">首页</a>
+        <a href="#research" data-i="research">研究方向</a>
+        <a href="#people" data-i="people" hidden>团队成员</a>
+        <a href="#publications" data-i="publications" hidden>代表论文</a>
+        <a href="#reading" data-i="reading">推荐阅读</a>
+        <a href="#about" data-i="about">团队简介</a>
+      </nav>
+      <div class="tools">
+        <button class="motion" type="button"><span aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></button>
+        <button class="search-btn" data-label="search" aria-haspopup="dialog" aria-keyshortcuts="Control+k Meta+k"><svg class="icon"><use href="#search"/></svg></button>
+        <div class="languages" role="group" aria-label="语言 / Language">
+
+          <button lang="zh-CN" data-lang="zh" aria-pressed="true" aria-label="中文版">中</button>
+          <button lang="en" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+        </div>
+        <button class="menu" aria-expanded="false" aria-controls="navigation" data-label="nav"><svg class="icon"><use href="#menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section id="home" aria-labelledby="title">
+      <div class="cinema">
+        <canvas id="screen" aria-hidden="true"></canvas>
+        <img id="still" alt="" hidden>
+        <button id="switch-work" aria-describedby="art-name"><span id="art-name" class="sr-only"></span></button>
+        <div class="introduction">
+          <div class="lab-name" data-i="subtitle"></div>
+          <h1 id="title" data-i="name">空间多尺度智能</h1>
+          <button type="button" class="lab-intro" aria-keyshortcuts="Enter">
+            <span class="keystrokes" aria-hidden="true"><span class="sentence"></span><i></i></span>
+            <kbd aria-hidden="true"><svg viewBox="0 0 20 16" class="icon"><path d="M17 2v8H3m4-4-4 4 4 4"/></svg></kbd>
+          </button>
+          <a class="campus" href="#about" data-i="footer"></a>
+        </div>
+      </div>
+    </section>
+    <section class="page" id="research" data-label="research" hidden>
+      <div class="study">
+        <div class="study-title">
+          <h2 data-i="research"></h2><span id="model-name"></span>
+        </div>
+        <div class="directions" role="group" data-label="research"></div>
+        <div id="study-copy" aria-live="polite"></div>
+        <div class="related">
+          <h3 data-i="related"></h3>
+          <a href="#reading" class="inline" id="more-topic"></a>
+        </div>
+        <div id="related-links"></div>
+      </div>
+    </section>
+    <section class="page" id="people" data-label="people" hidden>
+      <div class="spread">
+        <h2 data-i="people"></h2><div class="members"></div>
+      </div>
+    </section>
+    <section class="page" id="publications" data-label="publications" hidden>
+      <div class="spread">
+        <div class="section-head">
+          <h2 data-i="publications"></h2>
+          <div class="pub-tabs"><a href="#publications"></a><a href="#publications/featured"></a></div>
+        </div>
+        <div id="catalogue"></div><div class="papers" hidden></div>
+      </div>
+    </section>
+    <section id="tour" data-label="gallery" hidden>
+      <a class="return" href="#publications/featured"><svg class="icon back" aria-hidden="true"><use href="#arrow"/></svg><span></span></a>
+      <canvas id="flat-scan" hidden aria-hidden="true"></canvas>
+      <img id="flat-image" alt="" hidden>
+      <div id="tour-copy"></div>
+      <div id="finale" hidden>
+        <canvas id="characters" role="img"></canvas>
+      </div>
+      <div class="tour-foot">
+        <button class="previous"><svg class="icon back"><use href="#arrow"/></svg></button>
+        <div id="stations"></div>
+        <button class="next"><svg class="icon"><use href="#arrow"/></svg></button>
+      </div>
+    </section>
+    <section class="page" id="reading" data-label="reading" hidden>
+      <div class="spread">
+        <div class="section-head">
+          <h2 data-i="reading"></h2>
+          <label class="sort"><span></span><select id="order"></select></label>
+        </div>
+        <div class="library-nav">
+          <div class="filters" role="group" data-label="filter"></div>
+          <span id="count" role="status"></span>
+        </div>
+        <div id="library"></div>
+      </div>
+    </section>
+    <section class="page" id="about" data-label="about" hidden>
+      <div class="spread bios">
+        <div>
+          <h2 data-i="name"></h2>
+          <a href="https://www.swjtu.edu.cn/" class="inline" id="university" target="_blank" rel="noopener"><span data-i="univ"></span><svg class="icon"><use href="#external"/></svg></a>
+          <a href="https://scai.swjtu.edu.cn/" class="inline" target="_blank" rel="noopener"><span data-i="school"></span><svg class="icon"><use href="#external"/></svg></a>
+          <p data-i="place"></p>
+          <a id="contact" class="inline" hidden></a>
+          <div class="about-description"><p data-i="bio"></p><p data-i="example"></p></div>
+          <hr>
+          <h3 data-i="research"></h3>
+          <div id="about-links"></div>
+        </div>
+        <div>
+          <h2 data-i="supervisor"></h2>
+          <div class="advisor">
+            <img src="assets/chongshou-li.png" alt="李崇寿 · Chongshou Li" width="248" height="298">
+            <div><h3 data-i="advisorName"></h3>
+              <p data-i="advisorRole"></p>
+              <p data-i="advisorOffice"></p>
+              <p data-i="advisorDegree"></p>
+              <a href="https://faculty.swjtu.edu.cn/lics_cn/zh_CN/index/379794/list/index.htm" id="faculty-profile" class="inline" target="_blank" rel="noopener"><span data-i="advisorProfile"></span><svg class="icon"><use href="#external"/></svg></a>
+            </div>
+          </div>
+          <hr>
+          <div id="student-names">
+            <h3 data-i="doctoral" id="doctoral-label"></h3>
+            <ul id="doctoral" aria-labelledby="doctoral-label"></ul>
+            <h3 data-i="masters" id="masters-label"></h3>
+            <ul id="masters" aria-labelledby="masters-label"></ul>
+          </div>
+          <h3 data-i="publications" class="pub-heading"></h3>
+          <div id="about-papers"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <dialog id="results" aria-labelledby="result-title">
+    <div class="figure-top">
+      <div><div id="source"></div><h2 id="result-title"></h2></div>
+      <form method="dialog"><button autofocus><svg viewBox="0 0 24 24"><path d="M5 5L19 19M5 19L19 5"/></svg></button></form>
+    </div>
+    <p id="guide"></p>
+    <div id="figure-frame"><img id="comparison" alt=""></div>
+    <div class="figure-end">
+      <a id="full" target="_blank" rel="noopener"></a>
+      <a id="original" target="_blank" rel="noopener"></a>
+    </div>
+    <p id="attribution"></p>
+  </dialog>
+  <dialog id="finder" aria-labelledby="find-title">
+    <form method="dialog" class="find-input">
+      <svg class="icon"><use href="#search"/></svg>
+      <label id="find-title" class="sr-only" for="query" data-i="search"></label>
+      <input type="search" id="query" autocomplete="off" aria-controls="matches" autofocus>
+      <button class="round" data-label="close"><svg class="icon"><use href="#close"/></svg></button>
+    </form>
+    <div id="find-status" role="status"></div>
+    <div id="matches"></div>
+  </dialog>
+</body>
+</html>

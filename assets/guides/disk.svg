@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-450 -380 900 760" fill="none" stroke="#4a7dc5" stroke-width="1.1">
+  <defs>
+    <path id="tick" d="M0-282V-303 M-25-281L-25.6-288 M-49-278L-50-284 M-73-273L-75-279 M-97-265L-99-271 M-119-256L-122-263"/>
+    <g id="quarter"><use xlink:href="#tick"/><use xlink:href="#tick" transform="rotate(30)"/><use xlink:href="#tick" transform="rotate(60)"/></g>
+  </defs>
+  <g opacity=".26">
+    <circle r="279"/>
+    <circle r="327" stroke-dasharray="2 7"/>
+    <path d="M-383 0H383M0-344V344M-312 180L312-180" stroke-dasharray="3 6"/>
+    <path d="M-318-128A189 189 0 0 1 -105 -303M95 297A189 189 0 0 1 317 107"/>
+    <use xlink:href="#quarter"/><use xlink:href="#quarter" transform="rotate(90)"/>
+    <use xlink:href="#quarter" transform="rotate(180)"/><use xlink:href="#quarter" transform="rotate(270)"/>
+  </g>
+  <g stroke-width="1.6" fill="#f6faff" opacity=".58">
+    <circle cx="-283" cy="163.5" r="4"/><circle cx="283" cy="-163.5" r="4"/>
+    <path d="M-335 0H-319M-327-8V8M319 0H335M327-8V8M0-335V-319M-8-327H8M0 319V335M-8 327H8"/>
+  </g>
+</svg>

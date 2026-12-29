@@ -1,0 +1,47 @@
+SMI Lab | Gallery sources and acknowledgements
+
+Campus3D
+Xinke Li, Chongshou Li, Zekun Tong, Andrew Lim, Junsong Yuan and Yuwei Wu.
+Campus3D: A Photogrammetry Point Cloud Benchmark for Hierarchical
+Understanding of Outdoor Scene. ACM Multimedia 2020.
+https://doi.org/10.1145/3394171.3413661
+Comparison image: Figure 5, https://arxiv.org/abs/2008.04968
+
+Deep Hierarchical Learning for 3D Semantic Segmentation
+Chongshou Li, Yuheng Liu, Xinke Li, Yuning Zhang, Tianrui Li and Junsong Yuan.
+International Journal of Computer Vision, 2025.
+https://doi.org/10.1007/s11263-025-02387-6
+Comparison image: Figure 6, https://dhl3d.github.io/
+
+The interactive exhibits use two cropped, sampled Campus3D tiles with
+ground-truth annotations, not the models' predictions. The source data
+card lists MIT. The authors' comparison figures are separately credited
+above and are not covered by the code license.
+https://huggingface.co/datasets/Yuheng02/PointSegBase_Datasets
+Dataset revision 66d768b5dd33ae6e7d07e55534c386d558cc6bb7
+https://github.com/PointCloud-Lab/PointSegBase
+
+See vendor/three.LICENSE.txt and assets/fonts/OFL.txt for additional notices.
+
+PointSegBase
+MIT License
+
+Copyright (c) 2023 Deep Hierarchical Learning for 3D Segmentation
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

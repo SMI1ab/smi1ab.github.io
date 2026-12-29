@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-450 -380 900 760" fill="none" stroke="#4779bd" stroke-width="1.1">
+  <defs>
+    <g id="node" fill="#f2f7ff" stroke-width="1.5"><circle r="4.2"/></g>
+    <g id="tip" fill="#447bc6" stroke="none"><circle r="2.6"/></g>
+    <path id="cross" d="M-7 0H7M0-7V7"/>
+  </defs>
+  <g opacity=".23">
+    <ellipse cx="0" cy="231" rx="202" ry="36"/>
+    <ellipse cx="0" cy="231" rx="268" ry="51" stroke-dasharray="4 6"/>
+    <path d="M-319 231H319M-116 260L116 202M0 307V-279" stroke-dasharray="3 6"/>
+    <path d="M-311 113V-65M313 102V-111M-274-198H288" stroke-dasharray="2 6"/>
+    <use xlink:href="#cross" x="-268" y="231"/><use xlink:href="#cross" x="268" y="231"/>
+    <use xlink:href="#cross" y="-198"/>
+  </g>
+  <g opacity=".36">
+    <path d="M-14 113L-122-41 -219-88 -261-177 -311-198M-261-177L-246-244M-219-88L-311-27 -378-67M-311-27V52M-122-41L-105-165 -155-235M-105-165L-51-263M10 116L156-42 192-165 264-216M192-165L148-270M156-42L313-81 377-138M313-81L355 0M156-42L279 48 338 79"/>
+    <use xlink:href="#node" x="-261" y="-177"/><use xlink:href="#node" x="-311" y="-27"/>
+    <use xlink:href="#node" x="-105" y="-165"/><use xlink:href="#node" x="192" y="-165"/>
+    <use xlink:href="#node" x="313" y="-81"/><use xlink:href="#node" x="279" y="48"/>
+    <use xlink:href="#tip" x="-311" y="-198"/><use xlink:href="#tip" x="-246" y="-244"/>
+    <use xlink:href="#tip" x="-378" y="-67"/><use xlink:href="#tip" x="-311" y="52"/>
+    <use xlink:href="#tip" x="-155" y="-235"/><use xlink:href="#tip" x="-51" y="-263"/>
+    <use xlink:href="#tip" x="148" y="-270"/><use xlink:href="#tip" x="264" y="-216"/>
+    <use xlink:href="#tip" x="377" y="-138"/><use xlink:href="#tip" x="355" y="0"/>
+    <use xlink:href="#tip" x="338" y="79"/>
+  </g>
+</svg>

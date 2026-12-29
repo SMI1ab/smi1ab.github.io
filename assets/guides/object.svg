@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-450 -380 900 760" fill="none" stroke="#477ac1" stroke-width="1.15">
+  <defs>
+    <path id="grid" d="M-216 0H216M-216 54H216M-216-54H216M-216 108H216M-216-108H216M-216 162H216M-216-162H216M-216 216H216M-216-216H216"/>
+    <path id="cross" d="M-7 0H7M0-7V7"/>
+    <path id="box" d="M-231 -8L45-69 231 11 -47 81Z"/>
+  </defs>
+  <g opacity=".19">
+    <g transform="matrix(1 -.22 .71 .307 0 200)">
+      <use xlink:href="#grid"/><use xlink:href="#grid" transform="rotate(90)"/>
+    </g>
+    <path d="M-231-211V192M45-272V131M231-192V211M-47-122V281" stroke-dasharray="4 6"/>
+    <use xlink:href="#box" y="-203"/><use xlink:href="#box" y="200"/>
+    <path d="M-298-198V207M-318-191L-246-207M-318 212L-246 196M246-197L305-210M246 208L305 195M289-207V198" stroke-dasharray="2 6"/>
+  </g>
+  <g opacity=".46" stroke-width="1.45">
+    <use xlink:href="#cross" x="-231" y="-211"/><use xlink:href="#cross" x="45" y="-272"/>
+    <use xlink:href="#cross" x="231" y="-192"/><use xlink:href="#cross" x="-47" y="-122"/>
+    <use xlink:href="#cross" x="-231" y="192"/><use xlink:href="#cross" x="231" y="211"/>
+    <use xlink:href="#cross" x="-47" y="281"/>
+    <path d="M-303-197L-293-199M-303 208L-293 206M283-206L295-208M283 199L295 197"/>
+  </g>
+</svg>
