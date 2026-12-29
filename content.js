@@ -89,10 +89,10 @@ const lab = {
   ],
   // These are external recommendations, independent of the lab's publication list.
   readings:[
+    ["hierarchy","Nature","2025","Aligning Machine and Human Visual Representations across Abstraction Levels","Muttenthaler et al.","https://www.nature.com/articles/s41586-025-09631-6","用三选一任务检验模型与人类在不同抽象层次上的判断。","Triplet judgments reveal where visual models and humans disagree across levels of abstraction."],
     ["hierarchy","CVPR","2020","Making Better Mistakes: Leveraging Class Hierarchies with Deep Networks","Bertinetto et al.","https://arxiv.org/abs/1912.09393","两次预测都错了，怎样判断哪一次错得更远？","How do we distinguish a near miss from a more serious error?"],
     ["geometry","NeurIPS","2017","Poincaré Embeddings for Learning Hierarchical Representations","Nickel & Kiela","https://arxiv.org/abs/1705.08039","从树的分枝理解双曲空间为什么适合表达层次。","Why does hyperbolic geometry suit branching hierarchies?"],
     ["vision","CVPR","2019","PartNet: A Large-Scale Benchmark for Fine-Grained and Hierarchical Part-Level 3D Object Understanding","Mo et al.","https://arxiv.org/abs/1812.02713","同一件物体可以分成几层部件？图 1 展示了三种分割任务。","Figure 1 compares three ways to evaluate how a shape is divided into parts."],
-    ["hierarchy","Nature","2025","Aligning Machine and Human Visual Representations across Abstraction Levels","Muttenthaler et al.","https://www.nature.com/articles/s41586-025-09631-6","用三选一任务检验模型与人类在不同抽象层次上的判断。","Triplet judgments reveal where visual models and humans disagree across levels of abstraction."],
     ["vision","ICCV","2025","PartField: Learning 3D Feature Fields for Part Segmentation and Beyond","Liu et al.","https://arxiv.org/abs/2504.11451","从连续的三维特征场中提取离散的部件树。","How can a continuous 3D feature field yield a discrete hierarchy of parts?"],
     ["hierarchy","NeurIPS","2022","Hierarchical Classification at Multiple Operating Points","Valmadre","https://arxiv.org/abs/2210.10929","怎样衡量预测的准确性与具体程度之间的取舍？","How do accuracy and specificity trade off at different thresholds?"],
     ["geometry","ICML","2018","Hyperbolic Entailment Cones for Learning Hierarchical Embeddings","Ganea et al.","https://proceedings.mlr.press/v80/ganea18a.html","从对称的距离走向有方向的语义蕴含关系。","Entailment cones capture the direction of a hierarchy."],
