@@ -55,7 +55,7 @@ const lab = {
     search:["检索论文","Find a paper"],query:["检索标题、作者、会议或关键词","Search by title, author, venue or keyword"],
     empty:["没有匹配的论文，试试其他关键词。","No matching papers. Try a different keyword."],
     readArea:["相关论文","Related papers"],
-    guide:["从层次学习、非欧几何和三维空间智能到大模型的层次认知，按研究方向选读。", "Explore hierarchical learning, non-Euclidean geometry, 3D spatial intelligence and concept hierarchies in foundation models."],
+    guide:["按层次学习、非欧几何、大模型与层次认知、三维空间智能四个方向选读。", "Explore hierarchical learning, non-Euclidean geometry, concept hierarchies in foundation models and 3D spatial intelligence."],
     filter:["按研究方向筛选论文","Filter papers by research area"],
     all:["全部","All"],more:["展开全部","Show all"],fewer:["收起列表","Show fewer"],papers:["篇","papers"],
     close:["关闭","Close"], related:["相关导读","Suggested reading"],
@@ -73,7 +73,7 @@ const lab = {
     {src:"disk",name:["庞加莱圆盘","Poincaré disk"],topic:1,
      heading:["用几何表达层次","Geometry of hierarchies"],
      body:["圆盘里的七边形，在双曲空间中一样大。越靠近边缘，屏幕上就能容下越多分枝。这给了我们表示复杂层次结构的思路。","These heptagons are all the same size in hyperbolic space. The disk fits more branches near its edge, suggesting a way to represent large hierarchies."]},
-    {src:"object",name:["座椅部件","Chair parts"],topic:2,
+    {src:"object",name:["座椅部件","Chair parts"],topic:3,
      heading:["由部件理解整体","Parts make a whole"],
      body:["一段圆柱形点云来自椅腿，还是靠背的横杆？观察它与其他部件的连接，就能从局部形状推断它在整件物体中的作用。","Does this cylindrical patch of points belong to a leg or a backrest rail? Links to neighboring parts reveal how a piece functions in the whole chair."]}
   ],
@@ -86,14 +86,14 @@ const lab = {
      summary:["比较欧氏空间和双曲空间，研究距离、方向与维度如何影响模型对层次关系的表达。","We investigate how distance, direction and dimensionality affect the representation of hierarchies in Euclidean and hyperbolic spaces."],
      question:["两个部件离得近，意味着什么？","What does proximity mean?"],
      detail:["按外形分组时，圆柱形椅腿可能更像靠背横杆。按功能分组时，它又更接近方形桌腿。我们关心同一组表征能保留哪些关系，以及什么时候需要根据问题调整衡量相似性的方式。","A cylindrical chair leg can resemble a backrest rail in shape yet resemble a square table leg in function. We ask which relationships a shared representation can preserve and when the task should change how we measure similarity."]},
-    {id:"vision",art:"chair",title:["三维空间智能","3D spatial intelligence"],
-     summary:["从离散的点中识别物体部件，重建局部与整体的结构，并检验模型在新物体上的表现。","We identify parts in point clouds, recover the structure of objects and test whether these skills transfer to new shapes."],
-     question:["从局部点云能还原多少结构？","How much structure can a partial scan reveal?"],
-     detail:["点云记录物体表面的采样位置。要理解一把椅子，模型需要找出每条腿的边界，判断它们如何组成底座，并区分相互接触的不同部件。我们分别考察分割质量与部件之间的层次关系。","A point cloud samples the surface of an object. To understand a chair, a model needs to distinguish its legs, recognize how they form the base and separate parts that touch. We examine segmentation quality and relationships between parts separately."]},
     {id:"foundation",art:"concepts",title:["大模型与层次认知","Concept hierarchies in foundation models"],
      question:["大模型如何实现层次认知？","How do foundation models learn hierarchies of concepts?"],
      summary:["我们研究视觉与语言模型如何把图像中的细节与不同抽象层次的词语联系起来，并根据问题选择合适的回答。","We study how vision-language models connect visual details to words at different levels of abstraction and choose how specific an answer should be."],
-     detail:["同一张照片可以回答三个问题。画面里有什么家具？这是什么椅子？哪个部件可以调节高度？我们用这类问题检验模型能否从家具识别到办公椅，再定位到升降杆，并判断它的回答是否相互一致。","One photo can prompt three questions. What furniture is visible? What kind of chair is it? Which part adjusts its height? We test whether a model can identify an office chair, locate the adjustment lever and keep its answers consistent across levels."]}
+     detail:["同一张照片可以回答三个问题。画面里有什么家具？这是什么椅子？哪个部件可以调节高度？我们用这类问题检验模型能否从家具识别到办公椅，再定位到升降杆，并判断它的回答是否相互一致。","One photo can prompt three questions. What furniture is visible? What kind of chair is it? Which part adjusts its height? We test whether a model can identify an office chair, locate the adjustment lever and keep its answers consistent across levels."]},
+    {id:"vision",art:"chair",title:["三维空间智能","3D spatial intelligence"],
+     summary:["从离散的点中识别物体部件，重建局部与整体的结构，并检验模型在新物体上的表现。","We identify parts in point clouds, recover the structure of objects and test whether these skills transfer to new shapes."],
+     question:["从局部点云能还原多少结构？","How much structure can a partial scan reveal?"],
+     detail:["点云记录物体表面的采样位置。要理解一把椅子，模型需要找出每条腿的边界，判断它们如何组成底座，并区分相互接触的不同部件。我们分别考察分割质量与部件之间的层次关系。","A point cloud samples the surface of an object. To understand a chair, a model needs to distinguish its legs, recognize how they form the base and separate parts that touch. We examine segmentation quality and relationships between parts separately."]}
   ],
   // These are external recommendations, independent of the lab's publication list.
   readings:[
