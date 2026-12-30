@@ -2,8 +2,8 @@
    the local CJK subset in both Chinese and English layouts. */
 @font-face{font-family:"Grid Display";src:url(assets/fonts/grid-display.woff2?v=18) format("woff2");font-display:swap}
 @font-face{font-family:"Grid Text";src:url(assets/fonts/grid-text.woff2?v=18) format("woff2");font-display:swap}
-@font-face{font-family:"Lab Han";src:url(assets/fonts/han-demilight.woff2?v=22) format("woff2");font-weight:350;font-display:swap;unicode-range:U+4E00-9FFF}
-@font-face{font-family:"Lab Han";src:url(assets/fonts/han-regular.woff2?v=22) format("woff2");font-weight:400;font-display:swap;unicode-range:U+3000-303F,U+4E00-9FFF,U+FF00-FFEF}
+@font-face{font-family:"Lab Han";src:url(assets/fonts/han-demilight.woff2?v=23) format("woff2");font-weight:350;font-display:swap;unicode-range:U+4E00-9FFF}
+@font-face{font-family:"Lab Han";src:url(assets/fonts/han-regular.woff2?v=23) format("woff2");font-weight:400;font-display:swap;unicode-range:U+3000-303F,U+4E00-9FFF,U+FF00-FFEF}
 /* The room and the sculpture live on one perspective camera.
    Only the navigation and the lab caption are screen-aligned. */
 .cine{--night:#050918;--guide:"Grid Text","Lab Han",var(--font);
@@ -521,7 +521,6 @@ html[lang=en] .reading-note{line-height:1.5}
 }
 
 .cine .bios .about-description{margin-top:1.65em}
-.cine .bios .pub-heading{margin-top:1.55em}
 .cine .bios hr{margin:1.85em 0}
 .advisor{display:grid;grid-template-columns:clamp(116px,11vw,186px) 1fr;gap:clamp(18px,2vw,36px);align-items:center}
 .advisor img{width:100%;height:auto;border-radius:4px}
@@ -532,7 +531,6 @@ html[lang=en] .reading-note{line-height:1.5}
 #student-names li{max-width:100%;text-wrap:balance}
 #student-names li:lang(zh-CN){letter-spacing:.035em}
 @media(max-width:760px){
- .cine .bios>div:last-child{order:-1}
  .advisor{grid-template-columns:30% 1fr;align-items:start;gap:16px}
  #student-names ul{column-gap:1.35em}
 }
@@ -550,11 +548,8 @@ html[lang=en] .reading-note{line-height:1.5}
 .cine .editor-pick:before{content:"";display:inline-block;width:.44em;height:.44em;transform:rotate(45deg);background:currentColor;margin:0 .55em .12em .08em}
 .cine #contact-box{margin:1.4em 0 0;color:var(--sub)}
 .cine #contact-box .inline{margin:.25em 0 0;color:var(--accent)}
-.cine #news ul{list-style:none;padding:0;margin:0}
-.cine #news li{display:grid;grid-template-columns:auto 1fr;gap:1em;padding:1em 0;border-top:1px solid var(--line);font-size:.94em}
-.cine #news time{color:var(--accent);white-space:nowrap;font-family:var(--guide)}
-.cine #news .icon,#student-names .icon{width:.85em;height:.85em;margin-left:.42em}
-.cine #news a:hover,#student-names a:hover{color:var(--accent)}
+#student-names .icon{width:.85em;height:.85em;margin-left:.42em}
+#student-names a:hover{color:var(--accent)}
 #student-names small{display:block;color:var(--quiet)}
 #student-names a{color:var(--accent);font-size:.85em;margin-right:1em}
 .cine [data-cite]{cursor:pointer;font:inherit}
@@ -565,5 +560,58 @@ html[lang=en] .reading-note{line-height:1.5}
  .cine .filters button{white-space:normal;overflow-wrap:anywhere}
  .cine .study-title{gap:8px}
  .cine #model-name{font-size:13px}
- .cine #news li{grid-template-columns:1fr;gap:.25em}
+}
+
+/* News shares the reading list's type, hairlines and blue light. */
+.cine #news .spread{width:min(81%,1390px)}
+#news-count{color:var(--quiet);font-size:.94em}
+#news-tabs,#about-links,.news-links{display:flex;flex-wrap:wrap;align-items:baseline;gap:.6em 2em}
+#news-tabs{border-bottom:1px solid var(--line);gap:0 clamp(18px,2.5vw,48px)}
+#news-tabs button{color:var(--sub);padding:.45em 0 .8em;border-bottom:1px solid transparent}
+#news-tabs button[aria-pressed=true],#news-tabs button:hover{color:var(--accent);border-bottom-color:currentColor}
+#timeline{--gutter:clamp(106px,12vw,220px);--offset:clamp(26px,3vw,62px);--pad:clamp(28px,4.8dvh,60px);position:relative}
+#timeline:has(.news-year):before{content:"";position:absolute;top:0;bottom:0;left:var(--gutter);width:1px;background:linear-gradient(#587797,#456280 72%,transparent)}
+.news-year{display:grid;grid-template-columns:var(--gutter) minmax(0,1fr)}
+.cine #news .news-year h3{position:relative;padding-top:var(--pad);font:400 clamp(26px,2.3vw,41px)/1 var(--heading);letter-spacing:.03em}
+.news-year h3:after{content:"";position:absolute;top:calc(var(--pad) + .5em);right:0;width:8px;height:8px;transform:translate(55%,-50%);background:var(--accent);border-radius:50%;box-shadow:0 0 0 5px #233e5c,0 0 18px #75cbff99}
+.news-year ol{list-style:none;padding:0;margin:0 0 0 var(--offset);min-width:0}
+.news-item{display:flex;align-items:flex-start;justify-content:space-between;padding:var(--pad) 0;gap:3.5vw;overflow-wrap:anywhere}
+.news-item+.news-item,.news-year+.news-year ol{border-top:1px solid var(--line)}
+.news-copy{min-width:0;max-width:68ch}
+.news-meta{display:flex;align-items:center;gap:.85em;color:var(--accent);font-size:.94em;line-height:1.9}
+.news-meta time{color:var(--quiet);display:flex;align-items:center;gap:.85em}
+.news-meta time:after{content:"";width:20px;height:1px;background:#728caa}
+.news-item h4{font:400 clamp(20px,1.6vw,29px)/1.42 var(--guide);color:var(--chalk);margin:.4em 0 0;text-wrap:balance}
+.news-item p{color:var(--sub);margin:.6em 0 0;text-wrap:pretty}
+.news-links{margin-top:1.05em;font-size:.94em}
+.news-item img{display:block;width:clamp(185px,20vw,330px);height:clamp(132px,13.8vw,228px);object-fit:contain;flex:none}
+.news-empty{padding:var(--pad) 0;color:var(--quiet)}
+.cine #about-links{margin:1.3em 0}
+.cine #about-links a{margin:0}
+.cine #contact-box hr{margin:1.6em 0}
+@media(max-width:1000px){
+ .cine #news .spread{width:calc(100% - 2 * var(--rim))}
+}
+@media(max-width:760px){
+ #timeline{--gutter:6px;--offset:22px;--pad:25px}
+ .news-year{display:block;padding-left:var(--gutter)}
+ .cine #news .news-year h3{padding-left:var(--offset);font-size:24px}
+ .news-year h3:after{right:100%}
+ .news-year+.news-year ol{border:0}
+ .news-item{padding:14px 0 24px;flex-direction:column;align-items:flex-start;gap:1em}
+ .news-item+.news-item{padding-top:22px}
+ .news-item img{align-self:center;width:100%;height:clamp(135px,40vw,190px)}
+ #news-tabs{font-size:14px;gap:0 1.2em}
+ .news-links{gap:.6em 1.25em}
+ .cine .bios{grid-template-columns:minmax(0,1fr);gap:2.4em}
+}
+@media(max-width:430px){
+ #news-tabs{font-size:13px;justify-content:space-between;gap:0 6px}
+ html[lang=en] #news-tabs{font-size:clamp(11px,3.25vw,14px)}
+}
+@media(min-width:901px) and (max-width:1080px){
+ .cine .bar{gap:14px}
+ .cine .bar nav{gap:13px}
+ html[lang=en] .cine .bar nav a{font-size:13px}
+ .cine .tools{gap:10px}
 }

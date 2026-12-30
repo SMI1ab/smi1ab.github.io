@@ -8,11 +8,12 @@
   <meta name="theme-color" content="#060c19">
   <link rel="icon" href="assets/smi-contour.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
-  <script src="content.js?v=22" defer></script>
+  <script src="content.js?v=23" defer></script>
+  <script src="news.js?v=23" defer></script>
   <script src="publications.js?v=22" defer></script>
   <script src="shapes.js" defer></script>
-  <link rel="stylesheet" href="cine.css?v=22">
-  <script src="vendor/cine.js?v=22" defer></script>
+  <link rel="stylesheet" href="cine.css?v=23">
+  <script src="vendor/cine.js?v=23" defer></script>
   <script src="app.js?v=20" defer></script>
 </head>
 <body class="cine">
@@ -39,6 +40,7 @@
         <a href="#research" data-i="research">研究方向</a>
         <a href="#people" data-i="people" hidden>团队成员</a>
         <a href="#publications" data-i="publications" hidden>代表论文</a>
+        <a href="#news" data-i="news">学术动态</a>
         <a href="#reading" data-i="reading">推荐阅读</a>
         <a href="#about" data-i="about">团队简介</a>
       </nav>
@@ -113,6 +115,16 @@
         <button class="next"><svg class="icon"><use href="#arrow"/></svg></button>
       </div>
     </section>
+    <section class="page" id="news" aria-labelledby="news-title" hidden>
+      <div class="spread">
+        <div class="section-head">
+          <h2 id="news-title" data-i="news"></h2>
+          <span id="news-count" role="status"></span>
+        </div>
+        <div id="news-tabs" role="group"></div>
+        <div id="timeline"></div>
+      </div>
+    </section>
     <section class="page" id="reading" data-label="reading" hidden>
       <div class="spread">
         <div class="section-head">
@@ -133,12 +145,12 @@
           <a href="https://www.swjtu.edu.cn/" class="inline" id="university" target="_blank" rel="noopener"><span data-i="univ"></span><svg class="icon"><use href="#external"/></svg></a>
           <a href="https://scai.swjtu.edu.cn/" class="inline" target="_blank" rel="noopener"><span data-i="school"></span><svg class="icon"><use href="#external"/></svg></a>
           <p data-i="place"></p>
-          <div id="contact-box" hidden><p data-i="contactLabel"></p><a id="contact" class="inline"></a></div>
-          <div class="about-description"><p data-i="bio"></p><p data-i="example"></p></div>
-          <hr>
-          <h3 data-i="research"></h3>
-          <div id="about-links"></div>
-          <section id="news" hidden><hr><h3 data-i="news"></h3><ul></ul></section>
+          <div class="about-description"><p data-i="bio"></p></div>
+          <div id="about-links">
+            <a href="#research" class="inline"><span data-i="research"></span><svg class="icon"><use href="#arrow"/></svg></a>
+            <a href="#publications" class="inline"><span data-i="publications"></span><svg class="icon"><use href="#arrow"/></svg></a>
+          </div>
+          <div id="contact-box" hidden><hr><p data-i="contactLabel"></p><a id="contact" class="inline"></a></div>
         </div>
         <div>
           <h2 data-i="supervisor"></h2>
@@ -160,8 +172,6 @@
             <h3 data-i="alumni" id="alumni-label" hidden></h3>
             <ul id="alumni" aria-labelledby="alumni-label" hidden></ul>
           </div>
-          <h3 data-i="publications" class="pub-heading"></h3>
-          <div id="about-papers"></div>
         </div>
       </div>
     </section>

@@ -3,10 +3,6 @@ const lab = {
   email: "lics@swjtu.edu.cn",
   alumni: [],
   profiles: [],
-  news: [
-    ["2026-12", "团队主页上线，欢迎在论文展厅探索 Campus3D 和 DHL 的三维点云。", "Explore Campus3D and DHL in the new interactive paper gallery.", "#publications/featured"],
-    ["2025-07", "三维语义分割研究 DHL 发表于《国际计算机视觉杂志》（IJCV）。", "Our work on deep hierarchical learning for 3D semantic segmentation appeared in IJCV.", "https://doi.org/10.1007/s11263-025-02387-6"]
-  ],
   members: [],
   doctoral: [
     ["粟晨洪", "Chenhong Su"],
@@ -63,8 +59,8 @@ const lab = {
     filter:["按研究方向筛选论文","Filter papers by research area"],
     all:["全部","All"],more:["展开全部","Show all"],fewer:["收起列表","Show fewer"],papers:["篇","papers"],
     close:["关闭","Close"], related:["相关导读","Suggested reading"],
-    bio:["空间多尺度智能团队（SMI Lab）隶属于西南交通大学计算机与人工智能学院。我们研究机器如何把不同尺度的观察联系起来，从局部几何推断整体结构，从具体事物形成抽象概念。", "The Spatial Multiscale Intelligence Lab at the School of Computing and Artificial Intelligence, Southwest Jiaotong University, studies how machines connect observations across scales, from local geometry to whole objects and from concrete examples to abstract concepts."],
-    example:["一把椅子可以分解成椅背、座面和椅腿，也可以归入家具。我们研究模型如何区分“由什么组成”和“属于哪一类”，以及如何把这些关系应用到从未见过的物体和场景中。", "A chair has a back, a seat and legs. It is also a kind of furniture. We study how models distinguish parts from categories and apply these relationships to unfamiliar objects and scenes."],
+    bio:["空间多尺度智能团队（SMI Lab）隶属于西南交通大学计算机与人工智能学院。我们研究机器如何从局部几何推断整体结构，从具体事物形成抽象概念。","The Spatial Multiscale Intelligence Lab is part of the School of Computing and Artificial Intelligence at Southwest Jiaotong University. We study how machines infer whole structures from local geometry and form abstract concepts from concrete examples."],
+    example:["椅腿是椅子的一部分，椅子又是家具的一种。我们研究模型如何区分这两种关系。","A leg is part of a chair, and a chair is a kind of furniture. We study how models distinguish these two relationships."],
     place:["中国 · 四川 · 成都","Chengdu, Sichuan, China"],
     footer:["西南交通大学 · 计算机与人工智能学院", "Southwest Jiaotong University · School of Computing and Artificial Intelligence"],
     top:["返回顶部","Back to top"]
