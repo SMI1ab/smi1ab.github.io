@@ -55,6 +55,12 @@ html[lang=en] .lab-name{letter-spacing:.24em;font-size:.86em}
 html[lang=en] .cine .campus{letter-spacing:.016em;font-size:.9em}
 .cine .lab-intro{display:flex;gap:.68em;align-items:center;color:#e5eff9;height:2.1em;margin:.3em 0 .53em;letter-spacing:.035em}
 html[lang=en] .cine .lab-intro{letter-spacing:.005em;font-size:min(1.65vw,1.04em)}
+html[lang=en] .cine .lab-intro.long-question{max-width:100%}
+html[lang=en] .cine .long-question .keystrokes{white-space:normal;text-wrap:balance;line-height:1.2}
+html[lang=en] .cine .long-question kbd{flex-shrink:0}
+@media(aspect-ratio > 11/10){
+ html[lang=en] .cine .lab-intro.long-question{font-size:min(max(13px,1.32vw),1.04em)}
+}
 .keystrokes{display:inline-block;white-space:nowrap;transition:opacity .14s,transform .21s}
 .keystrokes i{display:inline-block;width:1.5px;height:1.05em;background:#a0deff;vertical-align:-.13em;margin-left:.15em;animation:cursor 1.25s step-end infinite}
 .cine .typing i,.cine .still-line i{animation:none}
