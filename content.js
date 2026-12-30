@@ -1,6 +1,12 @@
 // Bilingual entries use [Chinese, English]. The empty sections stay hidden.
 const lab = {
-  email: "",
+  email: "lics@swjtu.edu.cn",
+  alumni: [],
+  profiles: [],
+  news: [
+    ["2026-12", "团队主页上线，欢迎在论文展厅探索 Campus3D 和 DHL 的三维点云。", "Explore Campus3D and DHL in the new interactive paper gallery.", "#publications/featured"],
+    ["2025-07", "三维语义分割研究 DHL 发表于《国际计算机视觉杂志》（IJCV）。", "Our work on deep hierarchical learning for 3D semantic segmentation appeared in IJCV.", "https://doi.org/10.1007/s11263-025-02387-6"]
+  ],
   members: [],
   doctoral: [
     ["粟晨洪", "Chenhong Su"],
@@ -27,6 +33,8 @@ const lab = {
     ["陈俊", "Jun Chen"]
   ],
   publications: [],  text: {
+    alumni:["校友","Alumni"],news:["学术动态","News"],
+    contactLabel:["合作与招生咨询 · 李崇寿","Collaboration and admissions · Chongshou Li"],
     supervisor:["导师","Faculty advisor"],
     advisorName:["李崇寿","Chongshou Li"],
     advisorRole:["副教授 · 博士生导师","Associate Professor · PhD Supervisor"],
@@ -43,7 +51,7 @@ const lab = {
     school:["计算机与人工智能学院","School of Computing and Artificial Intelligence"],
     name:["空间多尺度智能","Spatial Multiscale Intelligence Lab"],
     subtitle:["Spatial Multiscale Intelligence Lab","空间多尺度智能"],
-    intro:["从局部几何到整体结构，我们研究如何让机器读懂三维空间，理解物体由哪些部件组成，以及它们如何相互关联。","We study how machines can infer the structure of a 3D object from its local geometry, identify its parts and understand how they fit together."],
+    intro:["从局部几何到整体结构，从具体事物到抽象概念，我们研究机器如何跨尺度理解世界。", "We study how machines connect local geometry to whole objects and concrete examples to abstract concepts."],
     explore:["开始探索","Explore"], meet:["了解团队","About us"],
     figure:["跨尺度合成点云示意图","Synthetic point clouds at different scales"],
     prev:["上一幕","Previous scene"],next:["下一幕","Next scene"],scroll:["向下滚动","Scroll to explore"],
@@ -51,14 +59,14 @@ const lab = {
     search:["检索论文","Find a paper"],query:["检索标题、作者、会议或关键词","Search by title, author, venue or keyword"],
     empty:["没有匹配的论文，试试其他关键词。","No matching papers. Try a different keyword."],
     readArea:["相关论文","Related papers"],
-    guide:["从层次学习入门到三维视觉前沿，按研究方向选读。","A selection of papers on hierarchical learning, geometry and 3D vision."],
+    guide:["从层次学习、非欧几何和三维空间智能到大模型的层次认知，按研究方向选读。", "Explore hierarchical learning, non-Euclidean geometry, 3D spatial intelligence and concept hierarchies in foundation models."],
     filter:["按研究方向筛选论文","Filter papers by research area"],
     all:["全部","All"],more:["展开全部","Show all"],fewer:["收起列表","Show fewer"],papers:["篇","papers"],
     close:["关闭","Close"], related:["相关导读","Suggested reading"],
-    bio:["空间多尺度智能团队隶属于西南交通大学计算机与人工智能学院。我们关注同一个三维物体在不同观察尺度下呈现的结构，以及学习算法如何利用这些结构识别新的物体。","The Spatial Multiscale Intelligence Lab is part of the School of Computing and Artificial Intelligence at Southwest Jiaotong University. We study how the structure of an object changes with the scale of observation and how this helps models recognize unfamiliar objects."],
-    example:["我们把几何、语义和空间关系放在一起研究，探索如何在标注有限、观测不完整的条件下，让模型识别从未见过的物体和部件。","We bring geometry, semantics and spatial relations together to study how models can recognize unfamiliar objects and parts from incomplete scans and limited annotations."],
+    bio:["空间多尺度智能团队（SMI Lab）隶属于西南交通大学计算机与人工智能学院。我们研究机器如何把不同尺度的观察联系起来，从局部几何推断整体结构，从具体事物形成抽象概念。", "The Spatial Multiscale Intelligence Lab at the School of Computing and Artificial Intelligence, Southwest Jiaotong University, studies how machines connect observations across scales, from local geometry to whole objects and from concrete examples to abstract concepts."],
+    example:["一把椅子可以分解成椅背、座面和椅腿，也可以归入家具。我们研究模型如何区分“由什么组成”和“属于哪一类”，以及如何把这些关系应用到从未见过的物体和场景中。", "A chair has a back, a seat and legs. It is also a kind of furniture. We study how models distinguish parts from categories and apply these relationships to unfamiliar objects and scenes."],
     place:["中国 · 四川 · 成都","Chengdu, Sichuan, China"],
-    footer:["西南交通大学 · 计算机与人工智能学院","Southwest Jiaotong University"],
+    footer:["西南交通大学 · 计算机与人工智能学院", "Southwest Jiaotong University · School of Computing and Artificial Intelligence"],
     top:["返回顶部","Back to top"]
   },
   views:[
@@ -78,18 +86,25 @@ const lab = {
      summary:["研究类别之间的从属关系与部件之间的组合关系，让模型在合适的粒度上做出判断。","We study how category hierarchies and part–whole relations let a model choose the right level of detail."],
      question:["模型应该回答到哪一层？","How specific should a prediction be?"],
      detail:["当一张图只露出家具的一角，模型可能有把握认出椅子，却没有足够的证据确定椅子的类型。我们研究如何利用粗细不同的标签进行学习，并分别评估回答的准确性、具体程度和错误的严重性。","A cropped photograph might show enough for a model to recognize a chair but leave its exact type uncertain. We study how models learn from labels at different levels and how to evaluate accuracy, specificity and the severity of errors separately."]},
-    {id:"geometry",art:"geometry",title:["几何表征学习","Geometric representations"],
+    {id:"geometry",art:"geometry",title:["非欧几何表征","Non-Euclidean representations"],
      summary:["比较欧氏空间和双曲空间，研究距离、方向与维度如何影响模型对层次关系的表达。","We investigate how distance, direction and dimensionality affect the representation of hierarchies in Euclidean and hyperbolic spaces."],
      question:["两个部件离得近，意味着什么？","What does proximity mean?"],
      detail:["按外形分组时，圆柱形椅腿可能更像靠背横杆。按功能分组时，它又更接近方形桌腿。我们关心同一组表征能保留哪些关系，以及什么时候需要根据问题调整衡量相似性的方式。","A cylindrical chair leg can resemble a backrest rail in shape yet resemble a square table leg in function. We ask which relationships a shared representation can preserve and when the task should change how we measure similarity."]},
-    {id:"vision",art:"chair",title:["三维点云理解","3D point clouds"],
+    {id:"vision",art:"chair",title:["三维空间智能","3D spatial intelligence"],
      summary:["从离散的点中识别物体部件，重建局部与整体的结构，并检验模型在新物体上的表现。","We identify parts in point clouds, recover the structure of objects and test whether these skills transfer to new shapes."],
      question:["从局部点云能还原多少结构？","How much structure can a partial scan reveal?"],
-     detail:["点云记录物体表面的采样位置。要理解一把椅子，模型需要找出每条腿的边界，判断它们如何组成底座，并区分相互接触的不同部件。我们分别考察分割质量与部件之间的层次关系。","A point cloud samples the surface of an object. To understand a chair, a model needs to distinguish its legs, recognize how they form the base and separate parts that touch. We examine segmentation quality and relationships between parts separately."]}
+     detail:["点云记录物体表面的采样位置。要理解一把椅子，模型需要找出每条腿的边界，判断它们如何组成底座，并区分相互接触的不同部件。我们分别考察分割质量与部件之间的层次关系。","A point cloud samples the surface of an object. To understand a chair, a model needs to distinguish its legs, recognize how they form the base and separate parts that touch. We examine segmentation quality and relationships between parts separately."]},
+    {id:"foundation",art:"concepts",title:["大模型与层次认知","Concept hierarchies in foundation models"],
+     question:["大模型如何实现层次认知？","How do foundation models learn hierarchies of concepts?"],
+     summary:["我们研究视觉与语言模型如何把图像中的细节与不同抽象层次的词语联系起来，并根据问题选择合适的回答。","We study how vision-language models connect visual details to words at different levels of abstraction and choose how specific an answer should be."],
+     detail:["同一张照片可以回答三个问题。画面里有什么家具？这是什么椅子？哪个部件可以调节高度？我们用这类问题检验模型能否从家具识别到办公椅，再定位到升降杆，并判断它的回答是否相互一致。","One photo can prompt three questions. What furniture is visible? What kind of chair is it? Which part adjusts its height? We test whether a model can identify an office chair, locate the adjustment lever and keep its answers consistent across levels."]}
   ],
   // These are external recommendations, independent of the lab's publication list.
   readings:[
     ["hierarchy","Nature","2025","Aligning Machine and Human Visual Representations across Abstraction Levels","Muttenthaler et al.","https://www.nature.com/articles/s41586-025-09631-6","用三选一任务检验模型与人类在不同抽象层次上的判断。","Triplet judgments reveal where visual models and humans disagree across levels of abstraction."],
+    ["foundation","arXiv","2023","HiCLIP: Contrastive Language-Image Pretraining with Hierarchy-aware Attention","Geng et al.","https://arxiv.org/abs/2303.02995","模型如何把局部的图像区域和词语组合成更高层次的概念？","How can a model group image regions and words into higher-level concepts?"],
+    ["foundation","ICML","2021","Learning Transferable Visual Models From Natural Language Supervision","Radford et al.","https://proceedings.mlr.press/v139/radford21a.html","从 CLIP 入手，理解图像和文字如何共享同一个表征空间。","Start with CLIP to see how images and text can share a representation space."],
+    ["foundation","arXiv","2021","On the Opportunities and Risks of Foundation Models","Bommasani et al.","https://arxiv.org/abs/2108.07258","基础模型的哪些能力可以迁移到新任务？这种迁移有哪些风险？","Which capabilities transfer to new tasks, and what risks come with that transfer?"],
     ["hierarchy","CVPR","2020","Making Better Mistakes: Leveraging Class Hierarchies with Deep Networks","Bertinetto et al.","https://arxiv.org/abs/1912.09393","两次预测都错了，怎样判断哪一次错得更远？","How do we distinguish a near miss from a more serious error?"],
     ["geometry","NeurIPS","2017","Poincaré Embeddings for Learning Hierarchical Representations","Nickel & Kiela","https://arxiv.org/abs/1705.08039","从树的分枝理解双曲空间为什么适合表达层次。","Why does hyperbolic geometry suit branching hierarchies?"],
     ["vision","CVPR","2019","PartNet: A Large-Scale Benchmark for Fine-Grained and Hierarchical Part-Level 3D Object Understanding","Mo et al.","https://arxiv.org/abs/1812.02713","同一件物体可以分成几层部件？图 1 展示了三种分割任务。","Figure 1 compares three ways to evaluate how a shape is divided into parts."],

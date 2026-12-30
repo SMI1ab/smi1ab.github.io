@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>空间多尺度智能 · 西南交通大学 | SMI Lab</title>
-  <meta name="description" content="西南交通大学计算机与人工智能学院空间多尺度智能团队。研究方向包括层次学习、几何表征与三维点云理解。">
+  <meta name="description" content="西南交通大学计算机与人工智能学院空间多尺度智能团队。研究方向包括层次学习、非欧几何表征、三维空间智能与大模型的层次认知。">
   <meta name="theme-color" content="#060c19">
   <link rel="icon" href="assets/smi-contour.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
-  <script src="content.js" defer></script>
-  <script src="publications.js" defer></script>
+  <script src="content.js?v=22" defer></script>
+  <script src="publications.js?v=22" defer></script>
   <script src="shapes.js" defer></script>
-  <link rel="stylesheet" href="cine.css?v=21">
-  <script src="vendor/cine.js?v=21" defer></script>
+  <link rel="stylesheet" href="cine.css?v=22">
+  <script src="vendor/cine.js?v=22" defer></script>
   <script src="app.js?v=20" defer></script>
 </head>
 <body class="cine">
@@ -133,11 +133,12 @@
           <a href="https://www.swjtu.edu.cn/" class="inline" id="university" target="_blank" rel="noopener"><span data-i="univ"></span><svg class="icon"><use href="#external"/></svg></a>
           <a href="https://scai.swjtu.edu.cn/" class="inline" target="_blank" rel="noopener"><span data-i="school"></span><svg class="icon"><use href="#external"/></svg></a>
           <p data-i="place"></p>
-          <a id="contact" class="inline" hidden></a>
+          <div id="contact-box" hidden><p data-i="contactLabel"></p><a id="contact" class="inline"></a></div>
           <div class="about-description"><p data-i="bio"></p><p data-i="example"></p></div>
           <hr>
           <h3 data-i="research"></h3>
           <div id="about-links"></div>
+          <section id="news" hidden><hr><h3 data-i="news"></h3><ul></ul></section>
         </div>
         <div>
           <h2 data-i="supervisor"></h2>
@@ -156,6 +157,8 @@
             <ul id="doctoral" aria-labelledby="doctoral-label"></ul>
             <h3 data-i="masters" id="masters-label"></h3>
             <ul id="masters" aria-labelledby="masters-label"></ul>
+            <h3 data-i="alumni" id="alumni-label" hidden></h3>
+            <ul id="alumni" aria-labelledby="alumni-label" hidden></ul>
           </div>
           <h3 data-i="publications" class="pub-heading"></h3>
           <div id="about-papers"></div>

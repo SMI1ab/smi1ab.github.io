@@ -1,6 +1,7 @@
 lab.publications = [
   {
     "id": "dhl",
+    "doi": "10.1007/s11263-025-02387-6",
     "short": "DHL",
     "exhibit": "dhl",
     "venue": "IJCV",

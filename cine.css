@@ -2,8 +2,8 @@
    the local CJK subset in both Chinese and English layouts. */
 @font-face{font-family:"Grid Display";src:url(assets/fonts/grid-display.woff2?v=18) format("woff2");font-display:swap}
 @font-face{font-family:"Grid Text";src:url(assets/fonts/grid-text.woff2?v=18) format("woff2");font-display:swap}
-@font-face{font-family:"Lab Han";src:url(assets/fonts/han-demilight.woff2) format("woff2");font-weight:350;font-display:swap;unicode-range:U+4E00-9FFF}
-@font-face{font-family:"Lab Han";src:url(assets/fonts/han-regular.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+3000-303F,U+4E00-9FFF,U+FF00-FFEF}
+@font-face{font-family:"Lab Han";src:url(assets/fonts/han-demilight.woff2?v=22) format("woff2");font-weight:350;font-display:swap;unicode-range:U+4E00-9FFF}
+@font-face{font-family:"Lab Han";src:url(assets/fonts/han-regular.woff2?v=22) format("woff2");font-weight:400;font-display:swap;unicode-range:U+3000-303F,U+4E00-9FFF,U+FF00-FFEF}
 /* The room and the sculpture live on one perspective camera.
    Only the navigation and the lab caption are screen-aligned. */
 .cine{--night:#050918;--guide:"Grid Text","Lab Han",var(--font);
@@ -539,3 +539,31 @@ html[lang=en] .reading-note{line-height:1.5}
 
 .cine #student-names h3{margin:0 0 .55em}
 .cine #student-names ul+h3{margin-top:1.1em}
+
+/* Keep long bilingual titles legible in the half-width research panel. */
+.cine .directions{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cine .directions button{gap:.5em;text-wrap:balance;min-height:3.25em}
+.cine .directions button:nth-child(odd){border-left:0}
+.cine .directions button:nth-child(n+3){border-top:1px solid #62718a}
+.cine #model-name{text-align:right}
+.cine .editor-pick{display:block;color:var(--accent);font:400 .77em/1.4 var(--guide);letter-spacing:.015em;margin-top:.55em}
+.cine .editor-pick:before{content:"";display:inline-block;width:.44em;height:.44em;transform:rotate(45deg);background:currentColor;margin:0 .55em .12em .08em}
+.cine #contact-box{margin:1.4em 0 0;color:var(--sub)}
+.cine #contact-box .inline{margin:.25em 0 0;color:var(--accent)}
+.cine #news ul{list-style:none;padding:0;margin:0}
+.cine #news li{display:grid;grid-template-columns:auto 1fr;gap:1em;padding:1em 0;border-top:1px solid var(--line);font-size:.94em}
+.cine #news time{color:var(--accent);white-space:nowrap;font-family:var(--guide)}
+.cine #news .icon,#student-names .icon{width:.85em;height:.85em;margin-left:.42em}
+.cine #news a:hover,#student-names a:hover{color:var(--accent)}
+#student-names small{display:block;color:var(--quiet)}
+#student-names a{color:var(--accent);font-size:.85em;margin-right:1em}
+.cine [data-cite]{cursor:pointer;font:inherit}
+.citation{margin:auto;background:#0b1425;border:1px solid var(--line);color:var(--chalk);padding:1.5em;width:min(90vw,640px)}
+.citation textarea{display:block;width:100%;height:45vh;background:transparent;color:inherit;padding:1em;margin-bottom:1em}
+@media(max-width:700px){
+ .cine .editor-pick{display:inline-block;margin:0 0 0 1em}
+ .cine .filters button{white-space:normal;overflow-wrap:anywhere}
+ .cine .study-title{gap:8px}
+ .cine #model-name{font-size:13px}
+ .cine #news li{grid-template-columns:1fr;gap:.25em}
+}
