@@ -12,8 +12,8 @@
   <script src="news.js?v=23" defer></script>
   <script src="publications.js?v=22" defer></script>
   <script src="shapes.js" defer></script>
-  <link rel="stylesheet" href="cine.css?v=23">
-  <script src="vendor/cine.js?v=23" defer></script>
+  <link rel="stylesheet" href="cine.css?v=24">
+  <script src="vendor/cine.js?v=24" defer></script>
   <script src="app.js?v=20" defer></script>
 </head>
 <body class="cine">
@@ -147,8 +147,14 @@
           <p data-i="place"></p>
           <div class="about-description"><p data-i="bio"></p></div>
           <div id="about-links">
-            <a href="#research" class="inline"><span data-i="research"></span><svg class="icon"><use href="#arrow"/></svg></a>
-            <a href="#publications" class="inline"><span data-i="publications"></span><svg class="icon"><use href="#arrow"/></svg></a>
+            <section aria-labelledby="about-research-title">
+              <h3 id="about-research-title" data-i="research"></h3>
+              <ul id="about-areas"></ul>
+            </section>
+            <section aria-labelledby="about-papers-title">
+              <h3 id="about-papers-title"></h3>
+              <ul id="about-papers"></ul>
+            </section>
           </div>
           <div id="contact-box" hidden><hr><p data-i="contactLabel"></p><a id="contact" class="inline"></a></div>
         </div>
